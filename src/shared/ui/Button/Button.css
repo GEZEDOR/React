@@ -1,0 +1,27 @@
+.shared-button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.shared-button--primary {
+    background-color: #ff93ff;
+    color: white;
+}
+
+.shared-button--primary:hover {
+    background-color: #eb3af6;
+}
+
+.shared-button--secondary {
+    background-color: #ff93ff;
+    color: white;
+}
+
+.shared-button--secondary:hover {
+    background-color: #eb3af6;
+}
